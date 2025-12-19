@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/snake-game/static/css/main.27446aa0.css",
+    "main.js": "/snake-game/static/js/main.7d536382.js",
+    "index.html": "/snake-game/index.html",
+    "main.27446aa0.css.map": "/snake-game/static/css/main.27446aa0.css.map",
+    "main.7d536382.js.map": "/snake-game/static/js/main.7d536382.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27446aa0.css",
+    "static/js/main.7d536382.js"
+  ]
+}
